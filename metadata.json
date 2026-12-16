@@ -1,0 +1,8 @@
+{
+  "name": "Remix Court Parisar Seva — Made by Harvansh Faujdar",
+  "description": "Mobile-friendly legal, e-Stamp, Notary, Typing \u0026 E-Mitra facilitation center at Court Parisar. Made by Harvansh Faujdar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
